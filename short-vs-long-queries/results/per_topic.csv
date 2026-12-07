@@ -1,0 +1,16 @@
+topic_id,round,topic,short_unbranded_runs,short_unbranded_searched,short_unbranded_fanout,short_unbranded_cited_domains,short_unbranded_distinct_per_run,short_unbranded_cit_overlap,long_unbranded_runs,long_unbranded_searched,long_unbranded_fanout,long_unbranded_cited_domains,long_unbranded_distinct_per_run,long_unbranded_cit_overlap,short_branded_runs,short_branded_searched,short_branded_fanout,short_branded_cited_domains,short_branded_distinct_per_run,short_branded_cit_overlap,long_branded_runs,long_branded_searched,long_branded_fanout,long_branded_cited_domains,long_branded_distinct_per_run,long_branded_cit_overlap,branded_qog_across,branded_qog_baseline,branded_qog_gap,branded_qog_both_within
+2,1,Device compliance reporting,15,15,1.467,0.8,0.2,0.441,15,15,2.2,1.667,0.733,0.586,15,15,2.067,0.8,0.067,0.657,14,14,3.5,1.071,0.214,0.729,0.221,0.543,-0.322,True
+3,1,Alerts when EDR goes offline,15,0,0.0,0.0,0.0,,15,15,1.267,1.533,0.467,0.464,15,15,1.333,2.267,0.667,0.341,14,14,1.786,2.357,0.571,0.465,0.316,0.534,-0.219,True
+4,2,Shadow AI discovery,10,10,3.0,1.0,0.1,1.0,10,3,1.1,0.9,0.7,0.214,10,10,2.0,1.7,0.3,0.444,10,10,2.6,2.2,0.3,0.881,0.307,0.447,-0.14,True
+5,2,AI acceptable-use enforcement,10,0,0.0,0.0,0.0,,10,10,3.5,3.1,1.0,0.318,9,9,2.667,0.778,0.111,0.611,10,10,3.9,0.9,0.1,0.8,0.253,0.444,-0.19,True
+6,2,"Allow enterprise AI, block personal accounts",10,0,0.0,0.0,0.0,,10,10,3.2,2.2,0.9,0.395,10,4,0.6,0.7,0.2,0.75,10,10,3.3,2.9,0.5,0.508,0.331,0.511,-0.18,True
+9,2,SSO for all SaaS apps,10,10,1.2,1.1,0.4,0.346,10,10,3.5,2.4,0.9,0.305,10,10,1.3,1.3,0.3,0.393,10,10,3.2,2.6,0.4,0.598,0.2,0.475,-0.275,True
+12,2,Measuring AI coding assistant ROI,10,0,0.0,0.0,0.0,,10,10,3.5,5.4,1.7,0.357,10,10,1.0,1.6,0.4,0.493,10,10,3.7,4.2,1.0,0.546,0.273,0.76,-0.487,True
+13,1,Build vs. buy CRM SMS,15,15,1.467,2.733,1.067,0.22,15,15,3.0,6.333,1.133,0.393,15,15,2.133,4.133,0.4,0.701,15,15,3.2,3.467,0.467,0.678,0.304,0.636,-0.331,True
+15,2,Nonprofit mass texting,10,1,0.1,0.3,0.3,,10,10,2.0,4.8,2.5,0.104,10,1,0.2,0.0,0.0,,10,10,2.5,4.0,1.4,0.372,0.331,0.473,-0.143,False
+16,2,Segmenting bulk SMS lists,10,0,0.0,0.0,0.0,,10,10,1.3,2.8,1.2,0.194,10,10,1.3,1.8,0.7,0.19,10,10,1.3,1.1,0.2,0.644,0.225,0.475,-0.251,True
+17,1,SMS length limits,15,15,1.0,2.267,0.533,0.404,15,15,2.533,5.4,1.067,0.428,15,15,1.0,1.8,0.133,0.805,15,15,2.6,3.267,0.6,0.593,0.22,0.502,-0.283,True
+19,2,Remanufactured vs. new laptops,10,10,1.0,3.0,1.3,0.242,10,10,2.3,4.9,1.7,0.33,10,10,1.0,1.0,0.1,1.0,10,10,2.4,4.3,0.9,0.448,0.252,0.522,-0.27,True
+21,2,ITAD vs. recycling,10,1,0.1,0.5,0.5,,10,10,1.1,3.7,1.3,0.322,10,10,1.2,1.2,0.3,0.807,10,10,2.2,2.3,0.5,0.631,0.365,0.605,-0.241,True
+23,2,Multi-site waste hauling costs,10,0,0.0,0.0,0.0,,10,10,1.7,2.9,1.5,0.095,10,10,1.7,1.6,0.4,0.591,10,10,2.0,1.7,0.4,0.593,0.334,0.561,-0.227,True
+24,1,Campus waste tracking software,15,15,2.067,5.6,1.733,0.18,14,14,2.286,11.786,3.071,0.34,15,15,1.6,6.067,1.933,0.225,15,15,2.4,8.8,2.8,0.224,0.547,0.612,-0.065,True
